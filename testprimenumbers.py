@@ -1,5 +1,4 @@
-num = 10000000
-
+num = 1
 while True:
     fac = 2
     while fac < num/2:
@@ -19,3 +18,4 @@ while True:
         
         
             
+
